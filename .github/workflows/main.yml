@@ -1,0 +1,15 @@
+name: test-workflow
+
+on:
+  workflow_dispatch:   # <-- lets you trigger manually
+  push:                # <-- runs on code push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      - name: 24f2008789@ds.study.iitm.ac.in
+        run: echo "Hello from GitHub Actions"
